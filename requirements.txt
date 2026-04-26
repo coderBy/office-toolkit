@@ -1,0 +1,10 @@
+pywebview
+pdfplumber
+pypdf[crypto]
+reportlab
+pypdfium2
+Pillow
+openpyxl
+pandas
+openai
+requests

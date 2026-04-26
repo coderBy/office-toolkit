@@ -1,0 +1,64 @@
+.tool-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.action-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.file-info {
+  color: #606266;
+  font-size: 13px;
+}
+
+.settings,
+.inspection-panel,
+.result-panel {
+  background: #fafafa;
+  border: 1px solid #ebeef5;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.summary-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.summary-item {
+  background: #ffffff;
+  border: 1px solid #ebeef5;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #303133;
+}
+
+.tip {
+  color: #909399;
+  font-size: 12px;
+  margin-left: 12px;
+}
+
+.submit-bar {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 8px;
+}
+
+.result-message {
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+.result-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}

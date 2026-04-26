@@ -1,0 +1,39 @@
+# IDE
+.idea/
+.vscode/
+
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.cache/
+frontend/.temp/
+frontend/.vite/
+frontend/*.local
+
+# Python backend
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.python-version
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Packaging / build outputs
+build/
+dist/
+*.tmp
+.tmp_pdf_vendor/
+.tmp_pdf_smoke/
+.packaging_vendor/
